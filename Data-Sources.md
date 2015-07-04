@@ -80,6 +80,13 @@ Viz of these data:
 http://stat.abs.gov.au/itt/r.jsp?databyregion
 
 -------------------------------------------------------
+WorkCover SA Experimental Dataset
+https://data.sa.gov.au/data/dataset/workcoversa-experiental-dataset
+
+- employer (workplace count)
+- remuneration amount
+
+-------------------------------------------------------
 
 Geographical Information
 
