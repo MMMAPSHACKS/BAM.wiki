@@ -78,3 +78,13 @@ See NRP, Economy, ASGS, 2009-2013 and NRP, Economy, LGA, 2009-2013
 
 Viz of these data:
 http://stat.abs.gov.au/itt/r.jsp?databyregion
+
+-------------------------------------------------------
+
+Geographical Information
+
+https://data.sa.gov.au/data/dataset/local-government-areas/resource/a0d86fa4-0397-4653-a37f-98c731dbe89b
+
+http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/2923.0.30.0012006?OpenDocument
+
+http://www.abs.gov.au/AUSSTATS/abs@.nsf/DetailsPage/1259.0.30.001July%202011?OpenDocument
