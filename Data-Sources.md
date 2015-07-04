@@ -28,7 +28,7 @@ Full data description:
 
 http://abr.business.gov.au/Documentation/UserGuideWebServiceMethods.aspx
 
-
+-------------------------------------------------------
 
 ASIC Companies Register
 
@@ -65,13 +65,11 @@ Data Fields:
 - Current Name Start Date 
 
 
-
 Full data description:
 
 http://data.gov.au/dataset/7b8656f9-606d-4337-af29-66b89b2eeefb/resource/9430b6b2-b28c-4b1a-a58a-a88b54912853/download/asicregisterdownloadhelpfile.pdf
 
-
-
+-------------------------------------------------------
 
 1379.0.55.001 - National Regional Profile, 2009-13 
 http://www.abs.gov.au/AUSSTATS/abs@.nsf/Lookup/1379.0.55.001Main+Features12009-13?OpenDocument
