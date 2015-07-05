@@ -2,5 +2,6 @@ Welcome to the BAM wiki!
 
 This is a project place for GovHack (Unleashed) project stuff.
 
-**Project Objective**
+See our GovHack project page at:
 
+https://hackerspace.govhack.org/content/bam-business-analytics-maps
