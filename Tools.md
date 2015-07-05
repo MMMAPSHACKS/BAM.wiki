@@ -7,7 +7,8 @@ The source directory contains data manipulation tools:
 * subset.cpp - pick a random subset of a csv file, including the first (header) row
 
 * each_yr.sh - run a script on a datafile for each year from 2001 to 2014
-  example usage:
+  example:
+
   ./each_yr.sh ../data/businesses.sa.csv ./openings.sh | egrep ^5042
 
 
