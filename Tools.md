@@ -1,0 +1,7 @@
+The source directory contains data manipulation tools:
+
+* abn.py - parses the Australian Business Register (ABR) (http://data.gov.au/dataset/abn-bulk-extract) data to produce a file for State == SA (a subset of the result is uploaded as sa_subset.txt) abn.py turns out to almost be a generic XML to CSV tool that may have a use with other 'simple' XML sources.
+
+* get_businesses.py - extracts the postcode, abn, start and end dates from the data produced by abn.py. This tool uses the Business-Names-register (http://data.gov.au/dataset/asic-companies-register) to augment this data with company registration date where it is available and not known within the ABR data
+
+* subset.cpp - pick a random subset of a csv file, including the first (header) row
