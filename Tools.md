@@ -5,3 +5,12 @@ The source directory contains data manipulation tools:
 * get_businesses.py - extracts the postcode, abn, start and end dates from the data produced by abn.py. This tool uses the Business-Names-register (http://data.gov.au/dataset/asic-companies-register) to augment this data with company registration date where it is available and not known within the ABR data
 
 * subset.cpp - pick a random subset of a csv file, including the first (header) row
+
+* each_yr.sh - run a script on a datafile for each year from 2001 to 2014
+
+* openings.sh - list the number of openings by postcode for a given year
+
+* closings.sh - list the number of closings by postcode for a given year
+
+* total_businesses.sh - list the number of businesses in a postcode area on a given year
+
